@@ -2,7 +2,7 @@
 
 A cinematic, "scene"-themed personal portfolio built with **React**, **Vite** and **Tailwind CSS v4**, with smooth scroll animations powered by **GSAP** and **Framer Motion**.
 
-**Live demo:** https://gopal-portfolio-nine.vercel.app/*
+**Live demo:** https://gopal-portfolio-nine.vercel.app/
 
 ---
 
